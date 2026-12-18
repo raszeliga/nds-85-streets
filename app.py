@@ -41,7 +41,7 @@ def carregar_camada(caminho_gpkg):
 
 # Caminhos dos arquivos
 
-caminho_ruas = "/Users/rafaelszeliga/Library/CloudStorage/OneDrive-Pessoal/PósGrad/2023 PPGCG/Artigo_2025/Artigo_2025_analises_3/gpkg/osm/malha_viaria_curitiba_3.gpkg"
+caminho_ruas = "https://github.com/raszeliga/nds-85-streets/raw/refs/heads/main/gpkg/malha_viaria_curitiba_3.gpkg"
 
 caminho_limite = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/bairros_dissolvido.gpkg"
 caminho_bairros = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/divisa_bairros_2.gpkg"
