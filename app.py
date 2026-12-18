@@ -81,7 +81,7 @@ coluna_selecionada = st.sidebar.selectbox("Speed Variable:", colunas_disponiveis
 st.sidebar.markdown("---")
 st.sidebar.header("Layer Styling")
 opacidade_pct = st.sidebar.slider("Street Opacity (%)", min_value=0, max_value=100, value=100, step=5)
-espessura_linha = st.sidebar.slider("Line Width (px)", min_value=0.5, max_value=5.0, value=2.0, step=0.5)
+espessura_linha = st.sidebar.slider("Line Width (px)", min_value=0.5, max_value=5.0, value=4.0, step=0.5)
 
 st.sidebar.markdown("---")
 st.sidebar.header("Transportation Corridors")
