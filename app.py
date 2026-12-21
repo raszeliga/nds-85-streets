@@ -41,7 +41,7 @@ def carregar_camada(caminho_gpkg):
 
 # Caminhos dos arquivos
 
-caminho_ruas = "https://github.com/raszeliga/nds-85-streets/raw/refs/heads/main/gpkg/malha_viaria_curitiba_3.gpkg"
+caminho_ruas = "https://github.com/raszeliga/nds-85-streets/raw/refs/heads/main/gpkg/malha_viaria_curitiba_3_full.gpkg"
 
 caminho_limite = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/bairros_dissolvido.gpkg"
 caminho_bairros = "https://github.com/raszeliga/nds-85/raw/refs/heads/main/gpkg/divisa_bairros_2.gpkg"
@@ -67,7 +67,7 @@ except Exception as e:
     st.stop()
 
 # --- 2. SIDEBAR: SELETORES E CAMADAS ---
-opcoes_velocidade = ["85 speed", "mean speed"]
+opcoes_velocidade = ["V85", "Mean Speed", "V85 RF"]
 colunas_disponiveis = [col for col in opcoes_velocidade if col in gdf_ruas.columns]
 
 if not colunas_disponiveis:
